@@ -1,5 +1,3 @@
-# Matching logic and reducing false-positives
-
 - Product and keyword matches are case-sensitive.
 - Keyword lookups match words in CVE descriptions whereas product lookups look at the actual affected products, as listed by the CVEs. 
 - Product lookups use 'startswith' and not an exact match, so a lookup for 'postgresql' returns hits for 'postgresql-<some version>', 'postgresql-libs-<some version>' etc.
